@@ -585,9 +585,9 @@ header {
   display: flex;
   align-items: center;
 }
-.value__img {
-  width: 20px;
-  height: 20px;
+.values__img {
+  width: 50%;
+  
 }
 .value:nth-child(1) .value__img--wrapper {
   background-color: #9ae6b4;
